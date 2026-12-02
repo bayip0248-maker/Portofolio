@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="id" data-theme="dark">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0B1120">
+    <meta
+      name="description"
+      content="Portofolio Exel Panji Irawan, mahasiswa Ilmu Komputer yang tertarik pada web development, data analysis, C++, dan Python."
+    >
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Exel Panji Irawan — Portofolio">
+    <meta
+      property="og:description"
+      content="Mahasiswa Ilmu Komputer yang senang belajar, membangun, dan berbagi."
+    >
+    <title>Exel Panji Irawan — Portofolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#konten-utama">Lewati ke konten utama</a>
+
+    <header class="site-header" id="navbar">
+      <nav class="nav container" aria-label="Navigasi utama">
+        <a class="nav__brand" href="#beranda" aria-label="Exel.dev, ke beranda">
+          <span class="nav__brand-mark" aria-hidden="true">E</span>
+          <span>exel<span class="text-primary">.dev</span></span>
+        </a>
+
+        <button
+          class="nav__toggle"
+          type="button"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+
+        <div class="nav__menu" id="nav-menu">
+          <a class="nav__link is-active" href="#beranda">Beranda</a>
+          <a class="nav__link" href="#tentang">Tentang</a>
+          <a class="nav__link" href="#skill">Skill</a>
+          <a class="nav__link" href="#proyek">Proyek</a>
+          <a class="nav__link" href="#kontak">Kontak</a>
+          <button class="theme-toggle" type="button" aria-label="Aktifkan tema terang">
+            <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path>
+            </svg>
+            <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20.2 15.1A8.5 8.5 0 0 1 8.9 3.8 8.5 8.5 0 1 0 20.2 15.1Z"></path>
+            </svg>
+            <span class="sr-only">Ganti tema</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="konten-utama">
+      <section class="hero section" id="beranda" aria-labelledby="hero-title">
+        <div class="container hero__layout">
+          <div class="hero__content" data-reveal>
+            <p class="eyebrow"><span class="eyebrow__dot"></span> Tersedia untuk belajar & berkolaborasi</p>
+            <p class="hero__greeting mono">// Halo, saya</p>
+            <h1 id="hero-title">Exel Panji <span class="text-primary">Irawan.</span></h1>
+            <p class="hero__role">Mahasiswa Ilmu Komputer</p>
+            <p class="hero__description">
+              Saya tertarik membangun hal bermanfaat melalui <strong>web development</strong>,
+              mengeksplorasi cerita di balik data, dan terus bertumbuh lewat kode.
+            </p>
+            <div class="hero__actions">
+              <a class="button button--primary" href="#proyek">
+                Lihat Proyek <span aria-hidden="true">↗</span>
+              </a>
+              <a class="button button--secondary" href="#kontak">Hubungi Saya</a>
+            </div>
+            <div class="hero__socials" aria-label="Tautan sosial">
+              <a href="mailto:exel04@gmail.com">exel04@gmail.com</a>
+              <span aria-hidden="true">·</span>
+              <a href="https://instagram.com/Xell_Chimaev" target="_blank" rel="noopener noreferrer">Instagram</a>
+            </div>
+          </div>
+
+          <div class="hero__visual" data-reveal aria-label="Ilustrasi kode">
+            <div class="code-card">
+              <div class="code-card__bar" aria-hidden="true">
+                <span></span><span></span><span></span>
+                <span class="code-card__filename">about-me.js</span>
+              </div>
+              <pre class="code-card__code"><code><span class="code-muted">const</span> <span class="code-blue">developer</span> = {
+  name: <span class="code-green">"Exel Panji Irawan"</span>,
+  role: <span class="code-green">"Computer Science Student"</span>,
+  interests: [
+    <span class="code-green">"Web Development"</span>,
+    <span class="code-green">"Data Analysis"</span>,
+    <span class="code-green">"C++ & Python"</span>
+  ],
+  <span class="code-blue">keepLearning</span>: <span class="code-purple">true</span>
+};</code></pre>
+              <div class="code-card__status"><span></span> selalu belajar, selalu membangun</div>
+            </div>
+            <div class="hero__visual-note mono">/* satu langkah kecil setiap hari */</div>
+          </div>
+        </div>
+        <a class="hero__scroll mono" href="#tentang" aria-label="Gulir ke bagian tentang saya">
+          <span></span> GULIR UNTUK MENJELAJAH
+        </a>
+      </section>
+
+      <section class="section section--alt" id="tentang" aria-labelledby="about-title">
+        <div class="container about__layout">
+          <div class="about__portrait-wrap" data-reveal>
+            <div class="about__portrait" role="img" aria-label="Ilustrasi abstrak sebagai placeholder foto Exel">
+              <div class="portrait-art" aria-hidden="true">
+                <span class="portrait-art__orbit"></span>
+                <span class="portrait-art__initials">E<span>P</span></span>
+                <span class="portrait-art__caption mono">EPI / 2026</span>
+              </div>
+            </div>
+            <span class="about__portrait-label mono">foto profil segera hadir</span>
+          </div>
+
+          <div class="about__content" data-reveal>
+            <p class="section-label mono">01. tentang saya</p>
+            <h2 id="about-title">Belajar hari ini,<br><span class="text-primary">membangun esok.</span></h2>
+            <p>
+              Saya Exel, mahasiswa baru Ilmu Komputer di Universitas Lampung,
+              PSDKU Way Kanan. Rasa ingin tahu membawa saya mengenal dunia pemrograman
+              dan membuat saya ingin terus mencoba hal baru.
+            </p>
+            <p>
+              Saat ini saya sedang memperkuat dasar web development, C++, Python,
+              dan analisis data. Portofolio ini menjadi ruang untuk mendokumentasikan
+              proses belajar, tugas, dan proyek yang saya kerjakan.
+            </p>
+            <dl class="about__facts">
+              <div><dt>Nama</dt><dd>Exel Panji Irawan</dd></div>
+              <div><dt>Kampus</dt><dd>Universitas Lampung</dd></div>
+              <div><dt>Jurusan</dt><dd>Ilmu Komputer PSDKU Way Kanan</dd></div>
+              <div><dt>Minat</dt><dd>Web, data, C++ & Python</dd></div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="skill" aria-labelledby="skills-title">
+        <div class="container">
+          <div class="section-heading" data-reveal>
+            <p class="section-label mono">02. yang sedang dipelajari</p>
+            <h2 id="skills-title">Skill & <span class="text-primary">mata kuliah.</span></h2>
+            <p>Fondasi yang terus saya kembangkan, satu konsep dan satu proyek pada satu waktu.</p>
+          </div>
+
+          <div class="skills__layout">
+            <div class="skills__group" data-reveal>
+              <h3 class="group-title"><span class="group-title__icon" aria-hidden="true">&lt;/&gt;</span> Skill teknis</h3>
+              <div class="skills__grid">
+                <article class="skill-card"><span class="skill-card__symbol mono">HTML</span><h4>HTML5</h4><p>Dasar</p></article>
+                <article class="skill-card"><span class="skill-card__symbol mono">CSS</span><h4>CSS3</h4><p>Dasar</p></article>
+                <article class="skill-card"><span class="skill-card__symbol mono">JS</span><h4>JavaScript</h4><p>Dasar</p></article>
+                <article class="skill-card"><span class="skill-card__symbol mono">C++</span><h4>C++</h4><p>Dasar</p></article>
+                <article class="skill-card"><span class="skill-card__symbol mono">Py</span><h4>Python</h4><p>Dasar</p></article>
+                <article class="skill-card"><span class="skill-card__symbol mono">∑</span><h4>Data Analysis</h4><p>Eksplorasi</p></article>
+              </div>
+            </div>
+
+            <div class="course-card" data-reveal>
+              <div class="course-card__heading">
+                <span class="course-card__icon" aria-hidden="true">✳</span>
+                <div><h3>Mata kuliah</h3><p>Dalam perjalanan akademik</p></div>
+              </div>
+              <div class="course-card__empty">
+                <span class="mono">[ daftar sedang disiapkan ]</span>
+                <p>Daftar mata kuliah akan ditambahkan setelah perkuliahan ditempuh.</p>
+              </div>
+              <span class="course-card__footer mono">UNILA · ILMU KOMPUTER</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="proyek" aria-labelledby="projects-title">
+        <div class="container">
+          <div class="section-heading section-heading--row" data-reveal>
+            <div>
+              <p class="section-label mono">03. karya pilihan</p>
+              <h2 id="projects-title">Proyek <span class="text-primary">saya.</span></h2>
+              <p>Beberapa hasil belajar dan eksplorasi yang sedang terus bertambah.</p>
+            </div>
+            <div class="project-filters" role="group" aria-label="Filter kategori proyek">
+              <button class="filter-button is-active" type="button" data-filter="semua" aria-pressed="true">Semua</button>
+              <button class="filter-button" type="button" data-filter="cpp" aria-pressed="false">C++</button>
+              <button class="filter-button" type="button" data-filter="python" aria-pressed="false">Python</button>
+              <button class="filter-button" type="button" data-filter="akademik" aria-pressed="false">Akademik</button>
+            </div>
+          </div>
+          <div class="projects__grid" id="projects-grid" aria-live="polite"></div>
+          <noscript>
+            <p class="noscript-note">Aktifkan JavaScript untuk melihat galeri proyek dan menggunakan filter.</p>
+          </noscript>
+        </div>
+      </section>
+
+      <section class="section" id="kontak" aria-labelledby="contact-title">
+        <div class="container contact__layout">
+          <div class="contact__content" data-reveal>
+            <p class="section-label mono">04. mari terhubung</p>
+            <h2 id="contact-title">Punya ide?<br><span class="text-primary">Mari bicara.</span></h2>
+            <p>
+              Terbuka untuk bertukar ide, belajar bersama, atau berkolaborasi.
+              Kirim pesan lewat formulir dan aplikasi email pilihanmu akan terbuka.
+            </p>
+            <a class="contact__phone" href="tel:085839477660" aria-label="Telepon 085839477660">
+              <span class="contact__phone-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M5 4h3l2 5-2 1.5a15 15 0 0 0 5.5 5.5L15 14l5 2v3a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1Z"></path>
+                </svg>
+              </span>
+              <span><small>Telepon</small><strong>085839477660</strong></span>
+              <span class="contact__arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="contact__socials">
+              <a href="https://instagram.com/Xell_Chimaev" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span></a>
+              <span class="mono">GITHUB: tautan profil belum tersedia</span>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form" novalidate data-reveal>
+            <div class="form-row">
+              <div class="form-field" data-field="nama">
+                <label for="nama">Nama</label>
+                <input id="nama" name="nama" type="text" autocomplete="name" minlength="3" required aria-describedby="nama-error">
+                <small class="form-field__error" id="nama-error"></small>
+              </div>
+              <div class="form-field" data-field="email">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error">
+                <small class="form-field__error" id="email-error"></small>
+              </div>
+            </div>
+            <div class="form-field" data-field="subjek">
+              <label for="subjek">Subjek</label>
+              <input id="subjek" name="subjek" type="text" minlength="5" required aria-describedby="subjek-error">
+              <small class="form-field__error" id="subjek-error"></small>
+            </div>
+            <div class="form-field" data-field="pesan">
+              <label for="pesan">Pesan</label>
+              <textarea id="pesan" name="pesan" rows="5" minlength="10" maxlength="500" required aria-describedby="pesan-error pesan-count"></textarea>
+              <div class="form-field__meta">
+                <small class="form-field__error" id="pesan-error"></small>
+                <small class="character-count mono" id="pesan-count">0/500</small>
+              </div>
+            </div>
+            <div class="form-field form-field--trap" aria-hidden="true">
+              <label for="website">Jangan isi kolom ini</label>
+              <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            <button class="button button--primary contact-form__submit" type="submit">
+              Siapkan email <span aria-hidden="true">↗</span>
+            </button>
+            <p class="contact-form__note">Form ini tidak menyimpan data. Pesan akan disiapkan di aplikasi email kamu.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="footer">
+      <div class="container footer__inner">
+        <a class="nav__brand" href="#beranda" aria-label="Exel.dev, kembali ke atas">
+          <span class="nav__brand-mark" aria-hidden="true">E</span>
+          <span>exel<span class="text-primary">.dev</span></span>
+        </a>
+        <p class="footer__copyright">© <span id="current-year"></span> Exel Panji Irawan. Dibuat dengan rasa ingin tahu.</p>
+        <a class="footer__top mono" href="#beranda">KEMBALI KE ATAS ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>
